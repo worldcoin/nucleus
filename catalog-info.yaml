@@ -10,5 +10,5 @@
   - "code-lang:kotlin"
 "spec":
   "lifecycle": "production"
-  "owner": "app"
+  "owner": "world-id-app"
   "type": "service"
